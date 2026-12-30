@@ -1,0 +1,17 @@
+{
+  "data": {
+    "csv_file": "participants.csv",
+    "sent_log_file": "sent_messages.csv",
+    "start_from_person": 1,
+    "max_people": 0
+  },
+  "email": {
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 465,
+    "sender_name": "Your Name",
+    "sender_email": "your-address@gmail.com",
+    "subject": "A message for {name}",
+    "body_text": "Hi {name},\n\nWrite your message here.\n\nBest regards,\nYour Name",
+    "delay_between_emails_sec": 3
+  }
+}
