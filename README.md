@@ -33,7 +33,7 @@ cd personalised-email-sender
 
 ### 2. Add your recipients
 
-Make a copy of `participants.example.csv`, name it `participants.csv`, and add your contacts:
+Open `participants.csv` and replace the sample entry with your contacts:
 
 ```csv
 Full Name,Gmail
@@ -45,7 +45,7 @@ The sender also accepts common alternatives such as `Name` and `Email` for the c
 
 ### 3. Write your message
 
-Make a copy of `config.example.json` and name it `config.json`. Edit the sender details, subject and message. For example:
+Open `config.json` and edit the sender details, subject and message. For example:
 
 ```json
 "sender_name": "Your Name",
@@ -54,7 +54,7 @@ Make a copy of `config.example.json` and name it `config.json`. Edit the sender 
 "body_text": "Hi {name},\n\nThank you for joining us!\n\nBest regards,\nYour Name"
 ```
 
-Use `{name}` or `{email}` in the subject or body. In JSON, `\n` creates a new line; use `{{` and `}}` for literal braces. Keep the rest of the example config intact.
+Use `{name}` or `{email}` in the subject or body. In JSON, `\n` creates a new line; use `{{` and `}}` for literal braces. Keep the rest of the config intact.
 
 ### 4. Preview the emails
 
@@ -105,4 +105,4 @@ If a connection fails during sending, delivery may be uncertain. Check Gmail’s
 
 ## Privacy and responsible use
 
-The default personal config, recipient file and sent log are listed in `.gitignore`. If you use different filenames, make sure those files are also kept out of version control. Gmail sending limits apply; send messages only to people who expect them.
+`config.json` and `participants.csv` are tracked by Git so you can edit them directly. Keep your personal edits local and do not commit or push recipient details or other private information. The default sent log is ignored by Git; if you use a different log filename, keep it out of version control too. Gmail sending limits apply; send messages only to people who expect them.
