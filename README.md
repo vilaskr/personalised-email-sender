@@ -15,7 +15,15 @@ A lightweight Python tool that reads names and email addresses from a CSV, fills
 - **Sent log** — skip addresses already recorded as sent when you resume a batch.
 - **Simple setup** — uses Python’s standard library; no extra packages required.
 
-## Requirements
+## Letterflow web app
+
+The `web/` folder contains the Vercel-hosted Letterflow interface. Upload a CSV with name, email and optional extra columns; column names become placeholders such as `{college}` and `{event}` (spaces become underscores). Choose an email style and optionally attach one file up to 2 MB to every email, including test emails.
+
+Send a test to yourself before starting a campaign. Campaign status and recipient names and addresses are stored in the same browser so you can resume; passwords and attachment contents are not saved. After a reload, provide the same CSV, message, sender, style and attachment. If delivery was interrupted, check Gmail Sent mail and explicitly mark the uncertain recipient as sent or not sent before continuing. Clearing browser storage loses the saved progress. Do not use this on a shared browser if recipient information should remain private.
+
+The web app uses Gmail SMTP and your app password is sent to the deployment for each email. Only use a deployment you trust. An accepted send does not guarantee inbox delivery.
+
+## Python sender requirements
 
 - Python 3 installed on your computer.
 - A Gmail account with two-step verification and a Gmail app password for sending. You can preview without one.
